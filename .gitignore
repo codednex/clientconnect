@@ -1,0 +1,48 @@
+# Gradle
+.gradle/
+build/
+dist/
+*.jar
+*.war
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.class
+*.classpath
+*.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Run files
+run/
+*.log
+
+# Environment
+.env
+.env.local
+
+# Maven (if used)
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+
+# Kotlin
+*.kt.bak
+kurc.yaml
+
+# Minecraft
+.minecraft/
+.mods/
+server/
+world/
+eula.txt

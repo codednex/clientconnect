@@ -1,0 +1,26 @@
+name: ClientConnect
+version: 1.21.11-beta1.0
+main: com.clientconnect.plugin.ClientConnectPlugin
+description: Client-Server connection plugin with anticheat and music support
+authors:
+  - Developer
+website: https://github.com/codednex/clientconnect
+
+commands:
+  server:
+    description: Server-side ClientConnect commands
+    usage: /server help
+    aliases:
+      - srv
+      - cc-server
+
+permissions:
+  clientconnect.admin:
+    description: Admin access to all commands
+    default: op
+  clientconnect.user:
+    description: Basic user access
+    default: true
+  clientconnect.anticheat:
+    description: Allows anticheat commands
+    default: op

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "clientconnect",
+  "version": "1.21.11-beta1.0",
+  "name": "Client Connect Mod",
+  "description": "Client-Server connection mod with anticheat and music support",
+  "authors": [
+    "Developer"
+  ],
+  "contact": {
+    "homepage": "https://github.com/codednex/clientconnect",
+    "sources": "https://github.com/codednex/clientconnect"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.clientconnect.mod.ClientConnectModInitializer"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "fabric-api": "*",
+    "minecraft": "~1.20"
+  }
+}
